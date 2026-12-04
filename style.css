@@ -1,0 +1,121 @@
+/* Styles for the personal portfolio website */
+
+/* Two-Column Layout */
+
+.portfolio {
+    display: grid;
+    grid-template-columns: 12rem minmax(0, 1fr);
+    margin: 0 auto;
+    min-height: 100vh;
+    font: 1rem/1.5 system-ui, sans-serif;
+    color: #344B65;
+    background: #DCE8F2;
+}
+
+nav, main {
+    padding: 1.25rem;
+    overflow-wrap: anywhere;
+}
+
+/* Navigation Sidebar */
+
+nav {
+    background: #BBD7EE;
+}
+
+nav h2 {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    padding: 0.75rem;
+    margin-bottom: 0.5rem;
+    color: #344B65;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* Navigation Hover Effect */
+
+nav a:hover {
+    background: #FFF0B5;
+}
+
+/* Main Content */
+
+main {
+    padding: 2rem;
+}
+
+section {
+    margin-bottom: 2.5rem;
+}
+
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+}
+
+h2 {
+    color: #344B65;
+}
+
+h3 {
+    font-weight: normal;
+}
+
+/* Welcome Message */
+
+.welcome {
+    display: inline-block;
+    background: #FFF0B5;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+}
+
+/* Footer */
+
+footer {
+    border-top: 1px solid #BBD7EE;
+    padding-top: 1rem;
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+/* Responsive Design - Tablet */
+
+@media (max-width: 894px) {
+    .portfolio {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0 1rem;
+    }
+
+    nav h2 {
+        margin-bottom: 1rem;
+    }
+}
+
+/* Responsive Design - Mobile */
+
+@media (max-width: 600px) {
+    main {
+        padding: 1rem;
+    }
+
+    h1 {
+        font-size: 1.7rem;
+    }
+}
